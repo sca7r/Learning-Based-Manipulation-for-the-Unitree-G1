@@ -21,6 +21,11 @@ is ACT (v3); a Diffusion Policy trained on the same data is compared against it 
 - **Like-for-like evaluation:** the same seeded starts for every policy, success computed from the simulator state,
   every trial saved as video; ACT and Diffusion Policy compared on the same 380 starts.
 
+<p align="center">
+  <img src="media/g1_table.webp" alt="The Unitree G1 at a table, holding a red cylinder above a green goal" width="54%">
+  <img src="media/g1_walk.webp" alt="The Unitree G1 taking a step" width="43%">
+</p>
+
 ## Watch the walkthrough
 
 [![Project walkthrough video: from my phone videos to a humanoid](media/journey_thumbnail.jpg)](https://youtu.be/CvTkpJ8X3cs)
@@ -410,6 +415,7 @@ not comparable.
 | Asset | Source | License |
 |---|---|---|
 | G1 29-DoF + Inspire hand MJCF | [xingzewu24/supermimic_vibed](https://github.com/xingzewu24/supermimic_vibed) | MIT |
+| G1 body in the two studio pictures | Unitree, from [MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie) | BSD-3-Clause |
 | Balance policy | [josabb/G1-humanoid-6dof-hands-locomotion-rl](https://huggingface.co/josabb/G1-humanoid-6dof-hands-locomotion-rl) | Apache-2.0 |
 | Hand tracking | [WiLoR-mini](https://github.com/warmshao/WiLoR-mini) (MANO hand model) | MANO is non-commercial; WiLoR to check |
 | Motion planning | [OMPL](https://ompl.kavrakilab.org) | BSD-3-Clause |
